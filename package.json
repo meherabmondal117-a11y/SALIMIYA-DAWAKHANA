@@ -1,0 +1,7 @@
+{
+  "name": "salimiya-dawakhana",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": { "start": "node server.js", "set-password": "node set-password.js", "test": "node --test test/security.test.js test/notify.test.js test/shop.test.js" }
+}
